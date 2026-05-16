@@ -1,0 +1,18 @@
+# Python Virtual Environment
+venv/
+__pycache__/
+*.pyc
+
+# Local Databases & Media
+chat_history.db
+users.db
+*.mp3
+*.wav
+
+# AI Models & Training Data (If you have leftovers)
+adapters/
+custom-bangla-model/
+train.jsonl
+
+# macOS System Files
+.DS_Store

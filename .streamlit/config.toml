@@ -1,0 +1,15 @@
+[theme]
+# The main accent color (used for buttons, loading spinners, etc.)
+primaryColor = "#ff4b4b"
+
+# The background color of the main chat area
+backgroundColor = "#ffffff"
+
+# The background color of the sidebar
+secondaryBackgroundColor = "#f0f2f6"
+
+# The color of the text
+textColor = "#262730"
+
+# The global font family (Options: "sans serif", "serif", or "monospace")
+font = "sans serif"
